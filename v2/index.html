@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleared · 真实航线飞行模拟</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./lib/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="view"></div>
+
+<!-- start menu -->
+<div id="menu">
+  <div class="menu-card">
+    <div class="brand"><span class="logo">◢</span> CLEARED <small>真实航线飞行模拟 · 美国主要机场</small></div>
+    <div class="grid">
+      <label>机场<select id="m-apt"></select></label>
+      <label>机型<select id="m-type">
+        <option value="A320">Airbus A320-200（电传 · 侧杆 · FCU）</option>
+        <option value="B738">Boeing 737-800（传统操纵 · 驾驶盘 · MCP）</option>
+      </select></label>
+      <label>起始状态<select id="m-scen">
+        <option value="gate">登机口 · 冷舱（从关车状态开始完整流程）</option>
+        <option value="runway">跑道对正 · 准备起飞</option>
+        <option value="final" selected>10 海里五边 · 3000 ft 进近</option>
+        <option value="short">6 海里短五边</option>
+      </select></label>
+      <label>跑道<select id="m-rwy"></select></label>
+      <label id="m-stand-row">登机口<select id="m-stand"></select></label>
+      <label id="m-ap-row" class="check"><input type="checkbox" id="m-ap"> 自动驾驶接通并预位 APPR（观察自动着陆）</label>
+      <label>时间<select id="m-time">
+        <option value="now">现在（机场当地实时）</option>
+        <option value="morning">上午</option><option value="noon" selected>中午</option>
+        <option value="dusk">黄昏</option><option value="night">夜间</option>
+      </select></label>
+      <label>天气<select id="m-wx"></select></label>
+    </div>
+    <div id="m-info" class="info"></div>
+    <button id="m-start">开始飞行</button>
+    <details class="keys-wrap"><summary>操作按键</summary><div id="keys"></div></details>
+    <p class="disclaimer">本游戏用公开数据（FAA NASR 航行资料、OpenStreetMap 机场地图、USGS 影像、AWS 地形）和公开的机型性能参数建模，用于学习飞行原理、程序与陆空通话。它不是经过认证的飞行训练设备，不能替代正规航校训练与执照考试。航空公司涂装与呼号均为虚构。</p>
+  </div>
+</div>
+
+<div id="loading"><div class="lcard"><div id="loading-msg">加载中…</div><div class="bar"><div id="loading-bar"></div></div></div></div>
+
+<div id="hud"></div>
+<div id="toasts"></div>
+<div id="radio"></div>
+<div id="checklist"></div>
+<div id="lesson"></div>
+<div id="atc-view"></div>
+<div id="tip"></div>
+
+<div id="help"><div class="hcard"><h3>操作按键 <small>（H 关闭）</small></h3><div id="keys2"></div></div></div>
+<div id="pause"><div class="pcard"><h2>暂停</h2><button id="p-resume">继续</button><button id="p-menu">返回主菜单</button></div></div>
+
+<script type="module" src="src/main.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{const k=document.getElementById('keys');const k2=document.getElementById('keys2');if(k&&k2)k2.innerHTML=k.innerHTML;},1500);});</script>
+</body>
+</html>
