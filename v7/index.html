@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleared · 真实航线飞行模拟</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./lib/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="view"></div>
+
+<!-- start menu: the globe with routes and flights, the panel for the chosen airport or flight -->
+<div id="menu">
+  <div id="globe"></div>
+  <div class="gtop">
+    <div class="brand"><span class="logo">◢</span> CLEARED <small>全球航线 · 真实机场 · A320 / 737</small></div>
+    <div class="chips" id="g-chips">
+      <button data-r="all" class="on">全球</button><button data-r="us">美国</button><button data-r="cn">中国</button>
+    </div>
+  </div>
+  <div class="ghint">拖动旋转地球 · 滚轮缩放 · 点击机场或航线上的飞机</div>
+  <div class="gcredit">影像 Sentinel-2 cloudless 2020 © EOX IT Services GmbH（含修改过的哥白尼 Sentinel 数据，CC BY-NC-SA 4.0）· USGS · 地图 © OpenStreetMap 贡献者</div>
+  <div class="menu-card panel" id="panel">
+    <div id="m-welcome">
+      <button id="m-newbie" class="newbie"><b>✈️ 第一次玩？从新手教学开始</b><span>教练先把要操作的地方圈出来，再告诉你按哪个键；不会也没关系，点「自动演示」看它做一遍</span></button>
+      <h2>选一个起点</h2>
+      <p>地球上的每个亮点都是一个可以飞的真实机场：青色是美国，红色是中国。航线上移动的小飞机是正在飞的航班，点一下可以看它飞到哪了，还能接管它飞最后的进近。</p>
+      <div id="m-list"></div>
+    </div>
+    <div id="m-head"></div>
+    <div id="m-form" style="display:none">
+      <div class="grid">
+      <label class="wide">机场<select id="m-apt"></select></label>
+
+            <label>机型<select id="m-type">
+        <option value="A320">Airbus A320-200（电传 · 侧杆 · FCU）</option>
+        <option value="B738">Boeing 737-800（传统操纵 · 驾驶盘 · MCP）</option>
+      </select></label>
+      <label>起始状态<select id="m-scen">
+        <optgroup label="新手教学（第一次玩选这里）">
+          <option value="coach-takeoff">第 1 课 · 起飞：从跑道起飞、爬升、听管制转弯（约 6 分钟）</option>
+          <option value="coach-land">第 2 课 · 着陆：从 10 海里五边落地停稳（约 6 分钟）</option>
+        </optgroup>
+        <optgroup label="自由飞行">
+        <option value="gate">登机口 · 冷舱（从关车状态开始完整流程）</option>
+        <option value="runway">跑道对正 · 准备起飞</option>
+        <option value="final" selected>10 海里五边 · 3000 ft 进近</option>
+        <option value="short">6 海里短五边</option>
+        </optgroup>
+      </select></label>
+      <div id="m-coach-note" class="wide coach-note"></div>
+      <label>跑道<select id="m-rwy"></select></label>
+      <label id="m-stand-row">登机口<select id="m-stand"></select></label>
+      <label id="m-ap-row" class="check"><input type="checkbox" id="m-ap"> 自动驾驶接通并预位 APPR（观察自动着陆）</label>
+      <label>时间<select id="m-time">
+        <option value="now">现在（机场当地实时）</option>
+        <option value="morning">上午</option><option value="noon" selected>中午</option>
+        <option value="dusk">黄昏</option><option value="night">夜间</option>
+      </select></label>
+      <label>天气<select id="m-wx"></select></label>
+    </div>
+      <div id="m-info" class="info"></div>
+      <div class="btns"><button id="m-back" class="ghost">← 返回地球</button><button id="m-start">开始飞行</button></div>
+    </div>
+    <p class="disclaimer">本游戏用公开数据（FAA NASR 航行资料、OurAirports、OpenStreetMap 机场地图、USGS 与 EOX Sentinel-2 影像、AWS 地形）和公开的机型性能参数建模，用于学习飞行原理、程序与陆空通话。中国机场的 ILS 频率等未公开数据为游戏设定值。它不是经过认证的飞行训练设备，不能替代正规航校训练与执照考试。航空公司涂装与呼号均为虚构。</p>
+  </div>
+  <div id="dive-fade"></div>
+</div>
+
+<div id="loading"><div class="lcard"><div id="loading-msg">加载中…</div><div class="bar"><div id="loading-bar"></div></div></div></div>
+
+<div id="hud"></div>
+<div id="toasts"></div>
+<div id="radio"></div>
+<div id="checklist"></div>
+<div id="lesson"></div>
+<div id="atc-view"></div>
+<div id="tip"></div>
+<div id="coach"></div>
+<div id="coach-ptr"></div>
+
+<div id="help"></div>
+<div id="keybar"></div>
+<div id="pause"><div class="pcard"><h2>暂停</h2><button id="p-resume">继续</button><button id="p-menu">返回主菜单</button></div></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
