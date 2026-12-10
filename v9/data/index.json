@@ -1,0 +1,564 @@
+{
+ "airac": "2026-11-26",
+ "airports": [
+  {
+   "icao": "KATL",
+   "name": "HARTSFIELD/JACKSON ATLANTA INTL",
+   "city": "ATLANTA",
+   "state": "GA",
+   "lat": 33.63669961,
+   "lon": -84.427864,
+   "elevFt": 1026.2,
+   "runways": [
+    "08L/26R",
+    "08R/26L",
+    "09L/27R",
+    "09R/27L",
+    "10/28"
+   ],
+   "tower": true,
+   "stands": 529
+  },
+  {
+   "icao": "KBOS",
+   "name": "GENERAL EDWARD LAWRENCE LOGAN INTL",
+   "city": "BOSTON",
+   "state": "MA",
+   "lat": 42.36294444,
+   "lon": -71.00638888,
+   "elevFt": 19.1,
+   "runways": [
+    "04L/22R",
+    "04R/22L",
+    "09/27",
+    "14/32",
+    "15L/33R",
+    "15R/33L"
+   ],
+   "tower": true,
+   "stands": 287
+  },
+  {
+   "icao": "KCLT",
+   "name": "CHARLOTTE/DOUGLAS INTL",
+   "city": "CHARLOTTE",
+   "state": "NC",
+   "lat": 35.21318694,
+   "lon": -80.95137916,
+   "elevFt": 747.9,
+   "runways": [
+    "01L/19R",
+    "01R/19L",
+    "18/36"
+   ],
+   "tower": true,
+   "stands": 380
+  },
+  {
+   "icao": "KDEN",
+   "name": "DENVER INTL",
+   "city": "DENVER",
+   "state": "CO",
+   "lat": 39.86166666,
+   "lon": -104.67316666,
+   "elevFt": 5433.8,
+   "runways": [
+    "07/25",
+    "08/26",
+    "16L/34R",
+    "16R/34L",
+    "17L/35R",
+    "17R/35L"
+   ],
+   "tower": false,
+   "stands": 430
+  },
+  {
+   "icao": "KDFW",
+   "name": "DALLAS-FORT WORTH INTL",
+   "city": "DALLAS-FORT WORTH",
+   "state": "TX",
+   "lat": 32.89723305,
+   "lon": -97.03769472,
+   "elevFt": 606.4,
+   "runways": [
+    "13L/31R",
+    "13R/31L",
+    "17C/35C",
+    "17L/35R",
+    "17R/35L",
+    "18L/36R",
+    "18R/36L"
+   ],
+   "tower": true,
+   "stands": 363
+  },
+  {
+   "icao": "KEWR",
+   "name": "NEWARK LIBERTY INTL",
+   "city": "NEWARK",
+   "state": "NJ",
+   "lat": 40.69248055,
+   "lon": -74.16868777,
+   "elevFt": 17.5,
+   "runways": [
+    "04L/22R",
+    "04R/22L",
+    "11/29"
+   ],
+   "tower": true,
+   "stands": 338
+  },
+  {
+   "icao": "KIAH",
+   "name": "GEORGE BUSH INTCNTL/HOUSTON",
+   "city": "HOUSTON",
+   "state": "TX",
+   "lat": 29.98443527,
+   "lon": -95.3414425,
+   "elevFt": 95.8,
+   "runways": [
+    "08L/26R",
+    "08R/26L",
+    "09/27",
+    "15L/33R",
+    "15R/33L"
+   ],
+   "tower": true,
+   "stands": 320
+  },
+  {
+   "icao": "KJFK",
+   "name": "JOHN F KENNEDY INTL",
+   "city": "NEW YORK",
+   "state": "NY",
+   "lat": 40.63992805,
+   "lon": -73.77869222,
+   "elevFt": 13,
+   "runways": [
+    "04L/22R",
+    "04R/22L",
+    "13L/31R",
+    "13R/31L"
+   ],
+   "tower": true,
+   "stands": 422
+  },
+  {
+   "icao": "KLAS",
+   "name": "HARRY REID INTL",
+   "city": "LAS VEGAS",
+   "state": "NV",
+   "lat": 36.08034277,
+   "lon": -115.15244861,
+   "elevFt": 2183.1,
+   "runways": [
+    "01L/19R",
+    "01R/19L",
+    "08L/26R",
+    "08R/26L"
+   ],
+   "tower": true,
+   "stands": 298
+  },
+  {
+   "icao": "KLAX",
+   "name": "LOS ANGELES INTL",
+   "city": "LOS ANGELES",
+   "state": "CA",
+   "lat": 33.94249638,
+   "lon": -118.40804861,
+   "elevFt": 127.8,
+   "runways": [
+    "06L/24R",
+    "06R/24L",
+    "07L/25R",
+    "07R/25L"
+   ],
+   "tower": true,
+   "stands": 523
+  },
+  {
+   "icao": "KLGA",
+   "name": "LAGUARDIA",
+   "city": "NEW YORK",
+   "state": "NY",
+   "lat": 40.77724222,
+   "lon": -73.87260555,
+   "elevFt": 20.7,
+   "runways": [
+    "04/22",
+    "13/31"
+   ],
+   "tower": true,
+   "stands": 185
+  },
+  {
+   "icao": "KMIA",
+   "name": "MIAMI INTL",
+   "city": "MIAMI",
+   "state": "FL",
+   "lat": 25.79536111,
+   "lon": -80.29011583,
+   "elevFt": 9.3,
+   "runways": [
+    "08L/26R",
+    "08R/26L",
+    "09/27",
+    "12/30"
+   ],
+   "tower": true,
+   "stands": 427
+  },
+  {
+   "icao": "KMSP",
+   "name": "MINNEAPOLIS-ST PAUL INTL/WOLD-CHAMBERLAIN",
+   "city": "MINNEAPOLIS",
+   "state": "MN",
+   "lat": 44.88197222,
+   "lon": -93.22177777,
+   "elevFt": 841.8,
+   "runways": [
+    "04/22",
+    "12L/30R",
+    "12R/30L",
+    "17/35"
+   ],
+   "tower": true,
+   "stands": 299
+  },
+  {
+   "icao": "KORD",
+   "name": "CHICAGO O'HARE INTL",
+   "city": "CHICAGO",
+   "state": "IL",
+   "lat": 41.97694027,
+   "lon": -87.90814972,
+   "elevFt": 680,
+   "runways": [
+    "04L/22R",
+    "04R/22L",
+    "09C/27C",
+    "09L/27R",
+    "09R/27L",
+    "10C/28C",
+    "10L/28R",
+    "10R/28L"
+   ],
+   "tower": true,
+   "stands": 544
+  },
+  {
+   "icao": "KPHX",
+   "name": "PHOENIX SKY HARBOR INTL",
+   "city": "PHOENIX",
+   "state": "AZ",
+   "lat": 33.43427777,
+   "lon": -112.01158333,
+   "elevFt": 1134.8,
+   "runways": [
+    "07L/25R",
+    "07R/25L",
+    "08/26"
+   ],
+   "tower": true,
+   "stands": 310
+  },
+  {
+   "icao": "KSAN",
+   "name": "SAN DIEGO INTL",
+   "city": "SAN DIEGO",
+   "state": "CA",
+   "lat": 32.73356277,
+   "lon": -117.18966333,
+   "elevFt": 16.8,
+   "runways": [
+    "09/27"
+   ],
+   "tower": true,
+   "stands": 185
+  },
+  {
+   "icao": "KSEA",
+   "name": "SEATTLE-TACOMA INTL",
+   "city": "SEATTLE",
+   "state": "WA",
+   "lat": 47.44988888,
+   "lon": -122.31177777,
+   "elevFt": 432.3,
+   "runways": [
+    "16C/34C",
+    "16L/34R",
+    "16R/34L"
+   ],
+   "tower": true,
+   "stands": 301
+  },
+  {
+   "icao": "KSFO",
+   "name": "SAN FRANCISCO INTL",
+   "city": "SAN FRANCISCO",
+   "state": "CA",
+   "lat": 37.61880555,
+   "lon": -122.37541666,
+   "elevFt": 13.1,
+   "runways": [
+    "01L/19R",
+    "01R/19L",
+    "10L/28R",
+    "10R/28L"
+   ],
+   "tower": true,
+   "stands": 374
+  },
+  {
+   "icao": "ZBAA",
+   "name": "BEIJING CAPITAL INTERNATIONAL AIRPORT",
+   "city": "BEIJING",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "北京首都国际机场",
+   "cityZh": "北京",
+   "lat": 40.077349,
+   "lon": 116.596702,
+   "elevFt": 102.8,
+   "runways": [
+    "01/19",
+    "18L/36R",
+    "18R/36L"
+   ],
+   "tower": true,
+   "stands": 78
+  },
+  {
+   "icao": "ZBAD",
+   "name": "BEIJING DAXING INTERNATIONAL AIRPORT",
+   "city": "BEIJING",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "北京大兴国际机场",
+   "cityZh": "北京",
+   "lat": 39.501289,
+   "lon": 116.413967,
+   "elevFt": 88.6,
+   "runways": [
+    "01L/19R",
+    "11L/29R",
+    "17L/35R",
+    "17R/35L"
+   ],
+   "tower": true,
+   "stands": 56
+  },
+  {
+   "icao": "ZSPD",
+   "name": "SHANGHAI PUDONG INTERNATIONAL AIRPORT",
+   "city": "SHANGHAI",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "上海浦东国际机场",
+   "cityZh": "上海",
+   "lat": 31.1434,
+   "lon": 121.805,
+   "elevFt": 15.1,
+   "runways": [
+    "15/33",
+    "16L/34R",
+    "16R/34L",
+    "17L/35R",
+    "17R/35L"
+   ],
+   "tower": true,
+   "stands": 147
+  },
+  {
+   "icao": "ZSSS",
+   "name": "SHANGHAI HONGQIAO INTERNATIONAL AIRPORT",
+   "city": "SHANGHAI",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "上海虹桥国际机场",
+   "cityZh": "上海",
+   "lat": 31.198104,
+   "lon": 121.33426,
+   "elevFt": 11.5,
+   "runways": [
+    "18L/36R",
+    "18R/36L"
+   ],
+   "tower": true,
+   "stands": 58
+  },
+  {
+   "icao": "ZGGG",
+   "name": "GUANGZHOU BAIYUN INTERNATIONAL AIRPORT",
+   "city": "GUANGZHOU",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "广州白云国际机场",
+   "cityZh": "广州",
+   "lat": 23.392401,
+   "lon": 113.299004,
+   "elevFt": 31.8,
+   "runways": [
+    "01L/19R",
+    "01R/19L",
+    "02L/20R",
+    "02R/20L",
+    "03/21"
+   ],
+   "tower": true,
+   "stands": 267
+  },
+  {
+   "icao": "ZGSZ",
+   "name": "SHENZHEN BAO'AN INTERNATIONAL AIRPORT",
+   "city": "SHENZHEN",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "深圳宝安国际机场",
+   "cityZh": "深圳",
+   "lat": 22.639474,
+   "lon": 113.803262,
+   "elevFt": 12.5,
+   "runways": [
+    "15/33",
+    "16L/34R",
+    "16R/34L"
+   ],
+   "tower": true,
+   "stands": 101
+  },
+  {
+   "icao": "ZUUU",
+   "name": "CHENGDU SHUANGLIU INTERNATIONAL AIRPORT",
+   "city": "CHENGDU",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "成都双流国际机场",
+   "cityZh": "成都",
+   "lat": 30.558257,
+   "lon": 103.945966,
+   "elevFt": 1647.0,
+   "runways": [
+    "02L/20R",
+    "02R/20L"
+   ],
+   "tower": true,
+   "stands": 112
+  },
+  {
+   "icao": "ZUTF",
+   "name": "CHENGDU TIANFU INTERNATIONAL AIRPORT",
+   "city": "CHENGDU",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "成都天府国际机场",
+   "cityZh": "成都",
+   "lat": 30.31252,
+   "lon": 104.441284,
+   "elevFt": 1429.6,
+   "runways": [
+    "01/19",
+    "02/20"
+   ],
+   "tower": true,
+   "stands": 88
+  },
+  {
+   "icao": "ZPPP",
+   "name": "KUNMING CHANGSHUI INTERNATIONAL AIRPORT",
+   "city": "KUNMING",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "昆明长水国际机场",
+   "cityZh": "昆明",
+   "lat": 25.110313,
+   "lon": 102.936743,
+   "elevFt": 6881.0,
+   "runways": [
+    "03/21",
+    "04L/22R",
+    "04R/22L"
+   ],
+   "tower": true,
+   "stands": 103
+  },
+  {
+   "icao": "ZLXY",
+   "name": "XI'AN XIANYANG INTERNATIONAL AIRPORT",
+   "city": "XI'AN",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "西安咸阳国际机场",
+   "cityZh": "西安",
+   "lat": 34.442207,
+   "lon": 108.762385,
+   "elevFt": 1546.4,
+   "runways": [
+    "05L/23R",
+    "06L/24R",
+    "06R/24L"
+   ],
+   "tower": true,
+   "stands": 105
+  },
+  {
+   "icao": "ZSHC",
+   "name": "HANGZHOU XIAOSHAN INTERNATIONAL AIRPORT",
+   "city": "HANGZHOU",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "杭州萧山国际机场",
+   "cityZh": "杭州",
+   "lat": 30.23609,
+   "lon": 120.428865,
+   "elevFt": 32.8,
+   "runways": [
+    "06/24",
+    "07/25"
+   ],
+   "tower": true,
+   "stands": 114
+  },
+  {
+   "icao": "ZUCK",
+   "name": "CHONGQING JIANGBEI INTERNATIONAL AIRPORT",
+   "city": "CHONGQING",
+   "state": "CN",
+   "country": "CN",
+   "nameZh": "重庆江北国际机场",
+   "cityZh": "重庆",
+   "lat": 29.712254,
+   "lon": 106.651895,
+   "elevFt": 1294.3,
+   "runways": [
+    "02L/20R",
+    "02R/20L",
+    "03L/21R",
+    "03R/21L"
+   ],
+   "tower": true,
+   "stands": 61
+  },
+  {
+   "icao": "VHHH",
+   "name": "HONG KONG INTERNATIONAL AIRPORT",
+   "city": "HONG KONG",
+   "state": "HK",
+   "country": "HK",
+   "nameZh": "香港国际机场",
+   "cityZh": "香港",
+   "lat": 22.31184,
+   "lon": 113.914862,
+   "elevFt": 29.4,
+   "runways": [
+    "07C/25C",
+    "07L/25R",
+    "07R/25L"
+   ],
+   "tower": true,
+   "stands": 90
+  }
+ ]
+}
